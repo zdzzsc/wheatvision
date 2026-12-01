@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.pt
+!models/gwhd-yolov8s.pt
+outputs/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.log
+*.download
+dist/
+build/
+*.egg-info/

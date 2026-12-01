@@ -1,0 +1,6 @@
+{
+  "dataset": "https://huggingface.co/datasets/dronefreak/GWHD",
+  "image": "https://huggingface.co/datasets/dronefreak/GWHD/resolve/f9c1aa8d46a72cb3b6a8171de1b7865ecd220af2/data/images/test/00890d0d95e9c6841d98c4c5846f84e09a6f87e7224f0e05872f35856c803ebf.png",
+  "license": "CC-BY-4.0",
+  "ground_truth_count": 144
+}
